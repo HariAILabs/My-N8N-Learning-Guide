@@ -1,0 +1,10 @@
+Getting Access codes for Google Products (like Drive, Calender etc):
+
+1. Headover to this link: https://console.cloud.google.com/apis/dashboard?project=pro-visitor-473406-s2
+2. Click on the "My First Project" in the top-left corner.
+3. Click on "New Project" and set the name for your  project and click on Create Project.
+4. Now go to "Enable APIs" page and create on "Enable".
+5. It requires you to set app name for your project etc etc. Finish that page. 
+6. Then go "Audience" page in the left corner. Add the email as the test user.
+7. Now go to "Clients" page. Select the application type (Give anything you want, it doesn't matter). Name the app again. You can get the authorised redirent URIs in the n8n pop which sent you to the Google OAuth Page. 
+8. Now you can get both the "Client ID" and "Client Secret"
